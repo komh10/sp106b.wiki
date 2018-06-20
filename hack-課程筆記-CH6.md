@@ -13,3 +13,8 @@ step2 : go through code and add user-defined label symbols<br>
 step3 : go again code ,handle all user-dedined variable symbols.<br>
 *@i -> put i in RAM16 ,Address from RAM16 .<br>
 <br>
+software modeules : <br>
+parser->constructor(input file)->has more Commands(if yes)-> go back to constructor<br>
+(if no)-> command type code ->hack assembly language ->binary code (dest= comp;jump)<br>
+<br>
+symbol table ->constructor(creates new empty symbol tables)-> add Entry-> contains->get address<br>
