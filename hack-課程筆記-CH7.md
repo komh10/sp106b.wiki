@@ -33,3 +33,25 @@ Arithmetic and boolean commands :<br>
 | or           | x or Y         |
 | not          | Not y          |
 <br>
+class level : <br>
+Static variables (static) <br>
+Private varialbes (this) <br>
+method level : <br> 
+Local variables (loacl) <br>
+Argument variables (argument)<br>
+mapped by compiler on four memory<br>
+<br>
+memory segments : 8separte <br>
+static , this , local , argument<br>
+that , constant , pointer , temp <br>
+<br>
+Vm commands : pop/push memory segment idex // idex 為非負整數<br>
+<br>
+function functionSymbol //function宣告<br>
+label labelSymbol //label 宣告<br>
+if-goto labelSymbol //pop x, if x=true, jump out the command after label symbol<br>
+<br> 
+heap : local ,argument ,this ,that //RAM 2048 -<br>
+static : RAM [16..255]<br>
+stack : RAM [256..2047] <br>
+constant : virtual segment <br>
