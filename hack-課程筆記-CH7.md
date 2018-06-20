@@ -35,3 +35,7 @@ Arithmetic and boolean commands :<br>
 | :--- | :----: | ----: |
 | aaaa | bbbbbb | ccccc |
 | a    | b      | c     |
+name | age
+---- | ---
+LearnShare | 12
+Mike |  32
