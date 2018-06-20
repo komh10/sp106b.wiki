@@ -31,3 +31,8 @@ Arithmetic and boolean commands :<br>
 | or           | x or Y         |
 | not          | Not y          |
 <br>
+| Age           | Time  | Food | Gold 
+| ------------  | ----  | ---  | ---  
+| Feudal Age    | 02:10 |  500 |    0 
+| Castle Age    | 02:40 |  800 |  200 
+| Imperial Age  | 03:30 | 1000 |  800 
