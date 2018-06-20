@@ -40,6 +40,7 @@ the argument pushed before the call disappeared from stack ,<br> and return valu
 
 ![](https://github.com/komh10/sp106b/blob/master/picture/CH8-1.png)<br>
 in VM implementation : when function f call function g<br>
+<br>
 save the return address within f's code <br>->save the virtual segment off <br>
 ->分配並且歸0 g所需數量的loacl veriables<br> -> set local and argument<br>
 segment pointer of g <br>-> transfer control to g<br>
