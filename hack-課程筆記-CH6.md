@@ -5,7 +5,6 @@ symbols :  <br>
 user-defined //RAM address 16<br>
 pre-defined //R0~R15<br>
 sp:R0,LCL:R1,ARG:R2,This:R3,That:R4<br>
-<br>
 build symbol  table : <br>
 step1 : pre-defined smybols R0~15<br>
 step2 : go through code and add user-defined label symbols<br>
