@@ -20,7 +20,7 @@ push y -> push 8 -> eq (ture) //(y=8) <br>
 or (ture) //(x<7) or (y=8)<br>
 Arithmetic and boolean commands :<br>
 |   command    |  Return value  |
-| :----------: | :------------: |
+| ---------- | ------------ |
 |     add      |  x+y           |
 |  sub         | x-y            |
 | neg          | -y             |
@@ -31,11 +31,3 @@ Arithmetic and boolean commands :<br>
 | or           | x or Y         |
 | not          | Not y          |
 <br>
-| left | center | right |
-| :--- | :----: | ----: |
-| aaaa | bbbbbb | ccccc |
-| a    | b      | c     |
-name | age
----- | ---
-LearnShare | 12
-Mike |  32
