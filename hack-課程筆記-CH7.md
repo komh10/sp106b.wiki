@@ -32,7 +32,7 @@ Arithmetic and boolean commands :<br>
 | not          | Not y          |
 <br>
 
-| Tables        | Are           | 
+| command        | Return value         | 
 | ------------- |:-------------:| 
 | col 3 is      | right-aligned |
 | col 2 is      | centered      |
