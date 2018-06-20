@@ -39,4 +39,10 @@ After g return :<br>
 the argument pushed before the call disappeared from stack ,<br> and return value appears at the top  of the stack<br>
 
 ![](https://github.com/komh10/sp106b/blob/master/picture/CH8-1.png)<br>
-in VM
+in VM implementation : when function f call function g<br>
+save the return address within f's code ->save the virtual segment off <br>
+->分配並且歸0 g所需數量的loacl veriables -> set local and argument<br>
+segment pointer of g -> transfer control to g<br>
+when g shot down and return f : <br>
+clear g's arguments from the stack -> restore the virtual segment of f<br>
+->Transfer control back to f<br>
