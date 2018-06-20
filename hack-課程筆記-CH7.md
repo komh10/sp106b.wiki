@@ -33,7 +33,7 @@ Arithmetic and boolean commands :<br>
 <br>
 
 | command        | Return value         | 
-| ------------- |:-------------:| 
+| :-------------: |:-------------:| 
 | col 3 is      | right-aligned |
 | col 2 is      | centered      |
 | zebra stripes | are neat      | 
