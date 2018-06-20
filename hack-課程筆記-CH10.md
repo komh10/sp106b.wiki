@@ -3,3 +3,20 @@ classifications  : keyword , symbol ,identifier ,intergerconstant , stringconsta
 <br>
 Parsing : text can be in an expression in a Natural language/programming  language<br>
 <br>
+Jack grammar : key word -> class , constructor , function ...<br>
+symbol:+-*/()...<br>
+intergerConstrant : 0..32767(16bit) <br>
+stringconstrant : ("") <br>
+indentifier : 識別碼 , (A-Z) , (a-z) letter (0-9).. <br>
+<br>
+program strutrue : <br>
+class : 'class' className '{'classVarDec * subroutineDec* '}'<br>
+classVarDec : ('static'|'field') type varName(','VarName)*;'<br>
+type : 'int' | 'char' ('boolean'|className)<br>
+subroutineDec : ('constructor'|'funtion'|'method')('void'|type)<br>
+parameterList : ((typeVarName)(','typeVarName)*)?<br>
+subroutineBody : '{'varDec*statments'}'<br>
+VarDec : 'var'type VarName(','varName)*';'<br>
+className/subroutineName/VarName : identifier <br>
+<br>
+
