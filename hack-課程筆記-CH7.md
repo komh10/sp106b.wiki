@@ -19,7 +19,8 @@ push x -> push 7 -> lt (false) //(x<7) <br>
 push y -> push 8 -> eq (ture) //(y=8) <br>
 or (ture) //(x<7) or (y=8)<br>
 Arithmetic and boolean commands :<br>
-<br> 
+<br>  
+
 | command        | Return value         | 
 | :-------------: |:-------------:| 
 | add          | x+y            |
