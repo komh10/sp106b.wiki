@@ -31,3 +31,7 @@ Arithmetic and boolean commands :<br>
 | or           | x or Y         |
 | not          | Not y          |
 <br>
+| left | center | right |
+| :--- | :----: | ----: |
+| aaaa | bbbbbb | ccccc |
+| a    | b      | c     |
