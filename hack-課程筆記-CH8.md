@@ -1,5 +1,5 @@
 | program   flow commands   |        | 
 | :-------------: |:-------------:| 
-| add          | x+y            |
-| sub          | x-y            |
-| neg          | -y             |
+| label          | declaration         |
+| goto         | label           |
+| if-goto         | label             |
