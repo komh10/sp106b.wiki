@@ -19,4 +19,11 @@ subroutineBody : '{'varDec*statments'}'<br>
 VarDec : 'var'type VarName(','varName)*';'<br>
 className/subroutineName/VarName : identifier <br>
 <br>
-
+statements : statement* <br>
+statement : let / if / while / do /return statement  <br>
+let statement : 'let' VarName ('['expression']')?'='expression';' <br>
+if statement : 'if' '('expression')''{'statements'}'('else''{'statements'}')?<br>
+while statement : 'while' '('expression')''{'statements'}'<br>
+do statement : 'do'subroutine call ';' <br>
+Return statement : 'return' expression?';' <br>
+![](https://github.com/komh10/sp106b/blob/master/picture/CH10.png) 
