@@ -34,6 +34,13 @@ Arithmetic and boolean commands :<br>
 
 | command        | Return value         | 
 | :-------------: |:-------------:| 
-| col 3 is      | right-aligned |
-| col 2 is      | centered      |
-| zebra stripes | are neat      | 
+| add          | x+y            |
+| sub          | x-y            |
+| neg          | -y             |
+| eq           | true if x=y    |
+| gt           | true if X>Y    |
+| lt           | ture if x<y    | 
+| and          | X and y        |
+| or           | x or Y         |
+| not          | Not y          |
+<br>
