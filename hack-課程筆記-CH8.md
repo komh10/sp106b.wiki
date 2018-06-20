@@ -37,3 +37,4 @@ invoke the function using the command call g nArgs // call g nArgs
 <br>
 After g return :<br>
 the argument pushed before the call disappeared from stack ,<br> and return value appears at the top  of the stack<br>
+![](https://github.com/komh10/sp106b/blob/master/picture/CH8-1.png)
